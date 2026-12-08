@@ -1,0 +1,638 @@
+﻿Time,User full name,Affected user,Event context,Component,Event name,Description,Origin,IP address
+"25/11/26, 19:58:43",Марченко Дарина,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.37
+"25/11/26, 19:54:33",Сидоренко Аліна,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.35
+"25/11/26, 19:17:02",Кравченко Софія,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.26
+"25/11/26, 18:53:41",Кравченко Софія,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.26
+"25/11/26, 18:23:59",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.23
+"25/11/26, 18:04:01",Сидоренко Аліна,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.35
+"25/11/26, 17:51:27",Савченко Артем,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.25
+"25/11/26, 17:00:00",Admin User,-,Course: Інженерія якості ПЗ,Logs,Log report viewed,The user viewed the log report for the course.,web,127.0.0.1
+"25/11/26, 16:56:40",Сидоренко Аліна,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.35
+"25/11/26, 15:52:34",Марченко Дарина,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.37
+"25/11/26, 15:18:52",Поліщук Назар,-,Course: Інженерія якості ПЗ,Forum,Some content has been posted.,The user posted a reply in forum '401'.,web,192.168.1.27
+"25/11/26, 15:14:39",Поліщук Назар,-,Course: Інженерія якості ПЗ,Forum,Discussion viewed,The user viewed discussion 'Лабораторна робота №2'.,web,192.168.1.27
+"25/11/26, 15:13:48",Руденко Вероніка,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.39
+"25/11/26, 14:50:23",Сидоренко Аліна,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.35
+"25/11/26, 14:06:55",Сидоренко Аліна,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.35
+"25/11/26, 12:11:05",Руденко Вероніка,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.39
+"25/11/26, 11:29:20",Руденко Вероніка,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.39
+"25/11/26, 11:24:58",Руденко Вероніка,-,Course: Інженерія якості ПЗ,Quiz,Course module viewed,The user viewed the 'quiz' activity with course module id '301'.,web,192.168.1.39
+"25/11/26, 10:26:08",Руденко Вероніка,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.39
+"25/11/26, 10:20:28",Поліщук Назар,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.27
+"25/11/26, 09:55:34",Сидоренко Аліна,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.35
+"25/11/26, 09:36:02",Сидоренко Аліна,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.35
+"25/11/26, 09:28:14",Марченко Дарина,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.37
+"25/11/26, 08:49:03",Ткаченко Олена,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.24
+"25/11/26, 08:28:14",Кравченко Софія,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.26
+"25/11/26, 08:06:23",Марченко Дарина,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.37
+"25/11/26, 06:11:24",Руденко Вероніка,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.39
+"25/11/26, 05:02:08",Коваленко Анна,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.20
+"25/11/26, 04:30:26",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Forum,Discussion viewed,The user viewed discussion 'Лабораторна робота №2'.,web,192.168.1.24
+"25/11/26, 04:06:03",Шевченко Ірина,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.22
+"25/11/26, 03:58:00",Сидоренко Аліна,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.35
+"25/11/26, 03:33:38",Марченко Дарина,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.37
+"25/11/26, 03:00:00",Guest user,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,10.0.0.5
+"25/11/26, 02:48:30",Марченко Дарина,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.37
+"25/11/26, 02:29:26",Коваленко Анна,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.20
+"25/11/26, 01:56:46",Бондаренко Максим,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.21
+"25/11/26, 01:55:51",Поліщук Назар,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.27
+"25/11/26, 01:34:11",Руденко Вероніка,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.39
+"25/11/26, 01:22:07",Марченко Дарина,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.37
+"25/11/26, 00:30:56",Руденко Вероніка,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.39
+"25/11/26, 00:26:22",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.22
+"24/11/26, 23:36:54",Марченко Дарина,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.37
+"24/11/26, 22:28:02",Кравченко Софія,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.26
+"24/11/26, 21:55:11",Кравченко Софія,-,Course: Інженерія якості ПЗ,Quiz,Course module viewed,The user viewed the 'quiz' activity with course module id '301'.,web,192.168.1.26
+"24/11/26, 20:44:08",Шевченко Ірина,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.22
+"24/11/26, 20:43:49",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.23
+"24/11/26, 20:05:00",Кравченко Софія,-,Course: Інженерія якості ПЗ,Quiz,Course module viewed,The user viewed the 'quiz' activity with course module id '301'.,web,192.168.1.26
+"24/11/26, 19:25:17",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.23
+"24/11/26, 17:34:46",Шевченко Ірина,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.22
+"24/11/26, 13:19:04",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Forum,Discussion viewed,The user viewed discussion 'Лабораторна робота №2'.,web,192.168.1.24
+"24/11/26, 12:46:50",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.23
+"24/11/26, 12:40:07",Ткаченко Олена,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.24
+"24/11/26, 09:49:44",Савченко Артем,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.25
+"24/11/26, 09:20:00",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.24
+"24/11/26, 04:40:54",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.22
+"24/11/26, 03:41:17",Мельник Дмитро,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.23
+"24/11/26, 03:31:01",Савченко Артем,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.25
+"24/11/26, 03:27:12",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.23
+"24/11/26, 01:58:12",Коваленко Анна,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.20
+"24/11/26, 01:55:31",Шевченко Ірина,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.22
+"23/11/26, 23:49:32",Шевченко Ірина,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.22
+"23/11/26, 23:14:15",Поліщук Назар,-,Course: Інженерія якості ПЗ,Forum,Some content has been posted.,The user posted a reply in forum '401'.,web,192.168.1.27
+"23/11/26, 21:31:58",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Forum,Course module viewed,The user viewed the 'forum' activity with course module id '401'.,web,192.168.1.23
+"23/11/26, 21:14:03",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.23
+"23/11/26, 20:48:26",Савченко Артем,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.25
+"23/11/26, 20:21:57",Поліщук Назар,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.27
+"23/11/26, 18:09:00",Кравченко Софія,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.26
+"23/11/26, 18:02:20",Петренко Богдан,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.31
+"23/11/26, 17:57:33",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt submitted,The user submitted an attempt on quiz '301'.,web,192.168.1.24
+"23/11/26, 14:14:12",Поліщук Назар,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.27
+"23/11/26, 14:08:34",Петренко Богдан,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.31
+"23/11/26, 14:06:16",Савченко Артем,-,Course: Інженерія якості ПЗ,Forum,Discussion viewed,The user viewed discussion 'Лабораторна робота №2'.,web,192.168.1.25
+"23/11/26, 13:29:13",Петренко Богдан,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.31
+"23/11/26, 13:09:17",Савченко Артем,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.25
+"23/11/26, 12:09:18",Петренко Богдан,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.31
+"23/11/26, 11:48:10",Петренко Богдан,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.31
+"23/11/26, 10:37:30",Бондаренко Максим,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.21
+"23/11/26, 07:41:50",Кравченко Софія,-,Course: Інженерія якості ПЗ,Forum,Some content has been posted.,The user posted a reply in forum '401'.,web,192.168.1.26
+"23/11/26, 05:14:18",Коваленко Анна,-,Course: Інженерія якості ПЗ,Quiz,Course module viewed,The user viewed the 'quiz' activity with course module id '301'.,web,192.168.1.20
+"23/11/26, 03:01:57",Поліщук Назар,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.27
+"23/11/26, 02:24:24",Коваленко Анна,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.20
+"23/11/26, 01:01:55",Кравченко Софія,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.26
+"23/11/26, 00:00:00",Guest user,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,10.0.0.5
+"22/11/26, 23:07:55",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.24
+"22/11/26, 22:57:30",Савченко Артем,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.25
+"22/11/26, 21:51:42",Кравченко Софія,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.26
+"22/11/26, 17:26:49",Ткаченко Олена,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.24
+"22/11/26, 17:25:11",Лисенко Владислав,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.29
+"22/11/26, 16:55:18",Романенко Катерина,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.30
+"22/11/26, 16:54:57",Романенко Катерина,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.30
+"22/11/26, 16:53:44",Лисенко Владислав,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.29
+"22/11/26, 16:51:16",Петренко Богдан,-,Course: Інженерія якості ПЗ,Forum,Some content has been posted.,The user posted a reply in forum '401'.,web,192.168.1.31
+"22/11/26, 16:48:17",Романенко Катерина,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.30
+"22/11/26, 15:58:01",Романенко Катерина,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.30
+"22/11/26, 15:38:24",Лисенко Владислав,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.29
+"22/11/26, 15:26:17",Лисенко Владислав,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.29
+"22/11/26, 15:03:13",Петренко Богдан,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.31
+"22/11/26, 14:00:02",Романенко Катерина,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.30
+"22/11/26, 13:44:23",Лисенко Владислав,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.29
+"22/11/26, 13:30:43",Лисенко Владислав,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.29
+"22/11/26, 13:13:39",Романенко Катерина,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.30
+"22/11/26, 12:59:30",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.22
+"22/11/26, 12:28:37",Романенко Катерина,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.30
+"22/11/26, 12:18:21",Лисенко Владислав,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.29
+"22/11/26, 11:26:15",Лисенко Владислав,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.29
+"22/11/26, 10:48:43",Поліщук Назар,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.27
+"22/11/26, 10:14:36",Романенко Катерина,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.30
+"22/11/26, 08:47:47",Коваленко Анна,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.20
+"22/11/26, 08:19:10",Коваленко Анна,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.20
+"22/11/26, 07:28:18",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.21
+"22/11/26, 07:26:12",Кравченко Софія,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.26
+"22/11/26, 06:03:22",Савченко Артем,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.25
+"22/11/26, 05:46:51",Савченко Артем,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt submitted,The user submitted an attempt on quiz '301'.,web,192.168.1.25
+"22/11/26, 02:33:31",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Quiz,Course module viewed,The user viewed the 'quiz' activity with course module id '301'.,web,192.168.1.22
+"22/11/26, 01:06:07",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.23
+"22/11/26, 01:04:11",Поліщук Назар,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.27
+"22/11/26, 00:45:24",Савченко Артем,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.25
+"22/11/26, 00:14:02",Савченко Артем,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.25
+"21/11/26, 22:26:49",Савченко Артем,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.25
+"21/11/26, 22:03:08",Шевченко Ірина,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.22
+"21/11/26, 21:33:33",Коваленко Анна,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.20
+"21/11/26, 18:31:45",Лисенко Владислав,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.29
+"21/11/26, 18:07:49",Лисенко Владислав,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt submitted,The user submitted an attempt on quiz '301'.,web,192.168.1.29
+"21/11/26, 17:35:53",Мороз Юлія,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.32
+"21/11/26, 17:33:08",Лисенко Владислав,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.29
+"21/11/26, 16:23:32",Олійник Вікторія,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.28
+"21/11/26, 15:35:41",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.22
+"21/11/26, 14:24:53",Лисенко Владислав,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.29
+"21/11/26, 14:20:01",Коваленко Анна,-,Course: Інженерія якості ПЗ,Quiz,Course module viewed,The user viewed the 'quiz' activity with course module id '301'.,web,192.168.1.20
+"21/11/26, 13:19:09",Поліщук Назар,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.27
+"21/11/26, 13:13:14",Шевченко Ірина,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.22
+"21/11/26, 12:12:58",Поліщук Назар,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.27
+"21/11/26, 11:54:19",Лисенко Владислав,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.29
+"21/11/26, 11:49:03",Коваленко Анна,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.20
+"21/11/26, 10:44:16",Лисенко Владислав,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.29
+"21/11/26, 10:27:31",Олійник Вікторія,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.28
+"21/11/26, 10:22:07",Олійник Вікторія,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.28
+"21/11/26, 06:24:31",Поліщук Назар,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.27
+"21/11/26, 03:09:53",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.21
+"21/11/26, 02:56:57",Кравченко Софія,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.26
+"21/11/26, 01:46:19",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt submitted,The user submitted an attempt on quiz '301'.,web,192.168.1.22
+"21/11/26, 01:44:52",Шевченко Ірина,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.22
+"20/11/26, 23:18:26",Мельник Дмитро,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.23
+"20/11/26, 22:56:34",Поліщук Назар,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.27
+"20/11/26, 22:40:48",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.23
+"20/11/26, 20:55:07",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Forum,Discussion viewed,The user viewed discussion 'Лабораторна робота №2'.,web,192.168.1.22
+"20/11/26, 19:07:02",Поліщук Назар,-,Course: Інженерія якості ПЗ,Quiz,Course module viewed,The user viewed the 'quiz' activity with course module id '301'.,web,192.168.1.27
+"20/11/26, 19:02:52",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.23
+"20/11/26, 19:00:51",Савченко Артем,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.25
+"20/11/26, 17:25:48",Павленко Денис,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.33
+"20/11/26, 17:04:30",Петренко Богдан,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.31
+"20/11/26, 16:22:48",Павленко Денис,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.33
+"20/11/26, 16:08:33",Бондаренко Максим,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.21
+"20/11/26, 14:59:46",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Quiz,Course module viewed,The user viewed the 'quiz' activity with course module id '301'.,web,192.168.1.21
+"20/11/26, 14:51:33",Коваленко Анна,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.20
+"20/11/26, 14:49:20",Петренко Богдан,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.31
+"20/11/26, 14:32:44",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.23
+"20/11/26, 13:43:18",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.24
+"20/11/26, 13:12:48",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt submitted,The user submitted an attempt on quiz '301'.,web,192.168.1.22
+"20/11/26, 12:52:54",Петренко Богдан,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.31
+"20/11/26, 12:32:06",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.23
+"20/11/26, 11:44:42",Петренко Богдан,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.31
+"20/11/26, 11:16:24",Коваленко Анна,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.20
+"20/11/26, 10:36:54",Бондаренко Максим,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.21
+"20/11/26, 09:36:21",Коваленко Анна,-,Course: Інженерія якості ПЗ,Forum,Discussion viewed,The user viewed discussion 'Лабораторна робота №2'.,web,192.168.1.20
+"20/11/26, 08:59:27",Кравченко Софія,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.26
+"20/11/26, 08:20:16",Поліщук Назар,-,Course: Інженерія якості ПЗ,Quiz,Course module viewed,The user viewed the 'quiz' activity with course module id '301'.,web,192.168.1.27
+"20/11/26, 07:44:36",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Forum,Some content has been posted.,The user posted a reply in forum '401'.,web,192.168.1.23
+"20/11/26, 05:02:06",Ткаченко Олена,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.24
+"20/11/26, 04:24:51",Савченко Артем,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt submitted,The user submitted an attempt on quiz '301'.,web,192.168.1.25
+"20/11/26, 01:43:43",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.21
+"20/11/26, 01:17:50",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.23
+"20/11/26, 00:44:44",Савченко Артем,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.25
+"19/11/26, 23:57:05",Коваленко Анна,-,Course: Інженерія якості ПЗ,Forum,Course module viewed,The user viewed the 'forum' activity with course module id '401'.,web,192.168.1.20
+"19/11/26, 23:26:40",Коваленко Анна,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.20
+"19/11/26, 22:20:39",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.21
+"19/11/26, 21:43:09",Коваленко Анна,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.20
+"19/11/26, 21:02:11",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.21
+"19/11/26, 18:48:01",Кравченко Софія,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt submitted,The user submitted an attempt on quiz '301'.,web,192.168.1.26
+"19/11/26, 18:46:10",Мороз Юлія,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.32
+"19/11/26, 18:20:33",Мороз Юлія,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.32
+"19/11/26, 17:04:27",Олійник Вікторія,-,Course: Інженерія якості ПЗ,Quiz,Course module viewed,The user viewed the 'quiz' activity with course module id '301'.,web,192.168.1.28
+"19/11/26, 16:47:08",Романенко Катерина,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.30
+"19/11/26, 16:21:07",Олійник Вікторія,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.28
+"19/11/26, 16:20:22",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.22
+"19/11/26, 16:06:49",Мороз Юлія,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.32
+"19/11/26, 15:58:24",Олійник Вікторія,-,Course: Інженерія якості ПЗ,Forum,Course module viewed,The user viewed the 'forum' activity with course module id '401'.,web,192.168.1.28
+"19/11/26, 15:44:59",Романенко Катерина,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.30
+"19/11/26, 14:51:34",Романенко Катерина,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.30
+"19/11/26, 14:28:35",Мороз Юлія,-,Course: Інженерія якості ПЗ,Forum,Course module viewed,The user viewed the 'forum' activity with course module id '401'.,web,192.168.1.32
+"19/11/26, 13:24:17",Романенко Катерина,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.30
+"19/11/26, 13:20:27",Романенко Катерина,-,Course: Інженерія якості ПЗ,Quiz,Course module viewed,The user viewed the 'quiz' activity with course module id '301'.,web,192.168.1.30
+"19/11/26, 13:14:51",Савченко Артем,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.25
+"19/11/26, 11:00:12",Мороз Юлія,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.32
+"19/11/26, 10:53:14",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.22
+"19/11/26, 10:51:28",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.22
+"19/11/26, 10:49:26",Олійник Вікторія,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.28
+"19/11/26, 10:46:07",Поліщук Назар,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.27
+"19/11/26, 09:18:49",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.21
+"19/11/26, 08:37:23",Поліщук Назар,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.27
+"19/11/26, 08:29:23",Кравченко Софія,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.26
+"19/11/26, 08:14:06",Коваленко Анна,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.20
+"19/11/26, 07:38:22",Поліщук Назар,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.27
+"19/11/26, 04:57:14",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.23
+"19/11/26, 04:00:16",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Forum,Discussion viewed,The user viewed discussion 'Лабораторна робота №2'.,web,192.168.1.23
+"19/11/26, 02:54:14",Савченко Артем,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.25
+"19/11/26, 02:30:28",Поліщук Назар,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.27
+"19/11/26, 01:32:00",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.23
+"19/11/26, 01:14:24",Савченко Артем,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.25
+"19/11/26, 01:09:25",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.22
+"19/11/26, 00:17:26",Бондаренко Максим,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.21
+"19/11/26, 00:05:51",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.23
+"19/11/26, 00:01:39",Мельник Дмитро,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.23
+"18/11/26, 23:53:05",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.21
+"18/11/26, 22:39:28",Коваленко Анна,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.20
+"18/11/26, 21:14:02",Бондаренко Максим,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.21
+"18/11/26, 20:32:02",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.22
+"18/11/26, 17:56:42",Лисенко Владислав,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.29
+"18/11/26, 17:44:31",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.24
+"18/11/26, 16:20:22",Поліщук Назар,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.27
+"18/11/26, 15:05:19",Лисенко Владислав,-,Course: Інженерія якості ПЗ,Forum,Course module viewed,The user viewed the 'forum' activity with course module id '401'.,web,192.168.1.29
+"18/11/26, 14:59:27",Лисенко Владислав,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.29
+"18/11/26, 14:10:09",Бондаренко Максим,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.21
+"18/11/26, 13:23:24",Поліщук Назар,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.27
+"18/11/26, 12:58:18",Кравченко Софія,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.26
+"18/11/26, 12:54:30",Коваленко Анна,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.20
+"18/11/26, 12:40:07",Лисенко Владислав,-,Course: Інженерія якості ПЗ,Forum,Some content has been posted.,The user posted a reply in forum '401'.,web,192.168.1.29
+"18/11/26, 11:46:41",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.24
+"18/11/26, 10:28:42",Коваленко Анна,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.20
+"18/11/26, 07:28:31",Поліщук Назар,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt submitted,The user submitted an attempt on quiz '301'.,web,192.168.1.27
+"18/11/26, 06:25:50",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.24
+"18/11/26, 05:31:20",Савченко Артем,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.25
+"17/11/26, 23:49:36",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.23
+"17/11/26, 22:58:07",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Forum,Discussion viewed,The user viewed discussion 'Лабораторна робота №2'.,web,192.168.1.21
+"17/11/26, 22:41:37",Коваленко Анна,-,Course: Інженерія якості ПЗ,Forum,Some content has been posted.,The user posted a reply in forum '401'.,web,192.168.1.20
+"17/11/26, 18:58:11",Поліщук Назар,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.27
+"17/11/26, 18:39:46",Савченко Артем,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.25
+"17/11/26, 18:00:00",Коваленко Анна,-,Course: Інженерія якості ПЗ,Logs,Log report viewed,The user viewed the log report for the course.,web,192.168.1.20
+"17/11/26, 14:44:44",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.21
+"17/11/26, 14:14:58",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.22
+"17/11/26, 14:04:17",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Quiz,Course module viewed,The user viewed the 'quiz' activity with course module id '301'.,web,192.168.1.22
+"17/11/26, 12:16:07",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Forum,Course module viewed,The user viewed the 'forum' activity with course module id '401'.,web,192.168.1.21
+"17/11/26, 11:34:56",Поліщук Назар,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.27
+"17/11/26, 11:03:11",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Forum,Course module viewed,The user viewed the 'forum' activity with course module id '401'.,web,192.168.1.23
+"17/11/26, 06:55:40",Савченко Артем,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.25
+"17/11/26, 06:45:23",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.24
+"17/11/26, 06:44:10",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.21
+"17/11/26, 02:59:51",Коваленко Анна,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.20
+"16/11/26, 23:57:02",Савченко Артем,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.25
+"16/11/26, 23:03:14",Кравченко Софія,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.26
+"16/11/26, 22:54:00",Ткаченко Олена,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.24
+"16/11/26, 22:25:44",Поліщук Назар,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.27
+"16/11/26, 21:29:39",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Quiz,Course module viewed,The user viewed the 'quiz' activity with course module id '301'.,web,192.168.1.22
+"16/11/26, 21:29:27",Кравченко Софія,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.26
+"16/11/26, 21:14:15",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.22
+"16/11/26, 20:38:20",Савченко Артем,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.25
+"16/11/26, 19:46:43",Коваленко Анна,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.20
+"16/11/26, 18:22:35",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.21
+"16/11/26, 17:56:14",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.21
+"16/11/26, 10:14:14",Мельник Дмитро,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.23
+"16/11/26, 09:23:48",Савченко Артем,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.25
+"16/11/26, 03:59:54",Поліщук Назар,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.27
+"16/11/26, 01:46:54",Поліщук Назар,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.27
+"16/11/26, 00:49:50",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt submitted,The user submitted an attempt on quiz '301'.,web,192.168.1.23
+"15/11/26, 23:50:27",Шевченко Ірина,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.22
+"15/11/26, 22:14:17",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.22
+"15/11/26, 22:13:24",Кравченко Софія,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.26
+"15/11/26, 21:30:55",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.23
+"15/11/26, 21:11:05",Поліщук Назар,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.27
+"15/11/26, 20:04:16",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.24
+"15/11/26, 19:08:39",Мельник Дмитро,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.23
+"15/11/26, 17:51:11",Савченко Артем,-,Course: Інженерія якості ПЗ,Forum,Discussion viewed,The user viewed discussion 'Лабораторна робота №2'.,web,192.168.1.25
+"15/11/26, 17:19:58",Савченко Артем,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.25
+"15/11/26, 17:19:31",Олійник Вікторія,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.28
+"15/11/26, 15:05:28",Олійник Вікторія,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.28
+"15/11/26, 15:04:49",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.21
+"15/11/26, 13:05:44",Бондаренко Максим,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.21
+"15/11/26, 13:00:46",Олійник Вікторія,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.28
+"15/11/26, 12:57:12",Олійник Вікторія,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.28
+"15/11/26, 12:26:46",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.24
+"15/11/26, 12:00:19",Олійник Вікторія,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.28
+"15/11/26, 11:54:36",Олійник Вікторія,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.28
+"15/11/26, 11:10:57",Олійник Вікторія,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.28
+"15/11/26, 10:38:23",Кравченко Софія,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.26
+"15/11/26, 10:21:07",Олійник Вікторія,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.28
+"15/11/26, 09:54:02",Мельник Дмитро,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.23
+"15/11/26, 09:42:51",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.24
+"15/11/26, 05:00:22",Шевченко Ірина,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.22
+"15/11/26, 04:00:54",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.23
+"15/11/26, 02:00:00",Коваленко Анна,-,Course: Інженерія якості ПЗ,Logs,Log report viewed,The user viewed the log report for the course.,web,192.168.1.20
+"15/11/26, 01:31:37",Кравченко Софія,-,Course: Інженерія якості ПЗ,Forum,Some content has been posted.,The user posted a reply in forum '401'.,web,192.168.1.26
+"15/11/26, 00:00:00",Guest user,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,10.0.0.5
+"14/11/26, 23:22:06",Савченко Артем,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.25
+"14/11/26, 23:15:10",Поліщук Назар,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.27
+"14/11/26, 22:59:39",Коваленко Анна,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.20
+"14/11/26, 22:51:40",Кравченко Софія,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.26
+"14/11/26, 22:47:23",Шевченко Ірина,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.22
+"14/11/26, 21:18:45",Поліщук Назар,-,Course: Інженерія якості ПЗ,Forum,Some content has been posted.,The user posted a reply in forum '401'.,web,192.168.1.27
+"14/11/26, 20:00:00",Коваленко Анна,-,Course: Інженерія якості ПЗ,Logs,Log report viewed,The user viewed the log report for the course.,web,192.168.1.20
+"14/11/26, 18:50:53",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.21
+"14/11/26, 18:32:46",Поліщук Назар,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.27
+"14/11/26, 17:51:16",Коваленко Анна,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.20
+"14/11/26, 15:29:10",Ткаченко Олена,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.24
+"14/11/26, 14:42:37",Кравченко Софія,-,Course: Інженерія якості ПЗ,Quiz,Course module viewed,The user viewed the 'quiz' activity with course module id '301'.,web,192.168.1.26
+"14/11/26, 14:38:40",Мороз Юлія,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.32
+"14/11/26, 14:30:21",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.24
+"14/11/26, 13:26:00",Савченко Артем,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.25
+"14/11/26, 13:21:00",Мороз Юлія,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.32
+"14/11/26, 13:15:45",Мороз Юлія,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.32
+"14/11/26, 12:25:18",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.24
+"14/11/26, 10:47:18",Кравченко Софія,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.26
+"14/11/26, 10:44:06",Кравченко Софія,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.26
+"14/11/26, 10:17:25",Мороз Юлія,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.32
+"14/11/26, 08:15:14",Савченко Артем,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.25
+"14/11/26, 06:30:34",Коваленко Анна,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.20
+"14/11/26, 03:58:48",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.23
+"14/11/26, 02:51:01",Мельник Дмитро,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.23
+"14/11/26, 02:37:38",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.22
+"14/11/26, 02:00:00",Коваленко Анна,-,Course: Інженерія якості ПЗ,Logs,Log report viewed,The user viewed the log report for the course.,web,192.168.1.20
+"14/11/26, 00:58:55",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.23
+"13/11/26, 23:30:05",Поліщук Назар,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.27
+"13/11/26, 22:04:45",Коваленко Анна,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.20
+"13/11/26, 19:48:54",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.22
+"13/11/26, 19:42:09",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Quiz,Course module viewed,The user viewed the 'quiz' activity with course module id '301'.,web,192.168.1.24
+"13/11/26, 18:00:28",Поліщук Назар,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.27
+"13/11/26, 17:42:35",Савченко Артем,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.25
+"13/11/26, 17:24:23",Петренко Богдан,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.31
+"13/11/26, 16:09:06",Кравченко Софія,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.26
+"13/11/26, 15:19:14",Петренко Богдан,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.31
+"13/11/26, 14:47:18",Коваленко Анна,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.20
+"13/11/26, 14:19:30",Шевченко Ірина,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.22
+"13/11/26, 12:24:51",Кравченко Софія,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.26
+"13/11/26, 12:16:29",Кравченко Софія,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.26
+"13/11/26, 10:46:05",Петренко Богдан,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.31
+"13/11/26, 10:26:08",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Quiz,Course module viewed,The user viewed the 'quiz' activity with course module id '301'.,web,192.168.1.21
+"13/11/26, 10:24:22",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.21
+"13/11/26, 10:10:01",Петренко Богдан,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.31
+"13/11/26, 10:04:47",Савченко Артем,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.25
+"13/11/26, 09:07:46",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.23
+"13/11/26, 08:52:59",Савченко Артем,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.25
+"13/11/26, 07:50:50",Шевченко Ірина,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.22
+"13/11/26, 07:48:44",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Forum,Course module viewed,The user viewed the 'forum' activity with course module id '401'.,web,192.168.1.23
+"13/11/26, 04:36:40",Савченко Артем,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.25
+"13/11/26, 02:04:06",Савченко Артем,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.25
+"13/11/26, 00:00:00",Мельник Дмитро,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.23
+"12/11/26, 23:12:50",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Forum,Course module viewed,The user viewed the 'forum' activity with course module id '401'.,web,192.168.1.24
+"12/11/26, 20:30:43",Савченко Артем,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.25
+"12/11/26, 19:57:50",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.22
+"12/11/26, 18:58:57",Павленко Денис,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.33
+"12/11/26, 18:37:22",Павленко Денис,-,Course: Інженерія якості ПЗ,Forum,Some content has been posted.,The user posted a reply in forum '401'.,web,192.168.1.33
+"12/11/26, 18:09:03",Мельник Дмитро,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.23
+"12/11/26, 16:57:36",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Forum,Discussion viewed,The user viewed discussion 'Лабораторна робота №2'.,web,192.168.1.22
+"12/11/26, 16:06:31",Бондаренко Максим,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.21
+"12/11/26, 15:51:01",Павленко Денис,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.33
+"12/11/26, 15:28:09",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.24
+"12/11/26, 14:51:30",Ткаченко Олена,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.24
+"12/11/26, 14:33:20",Ткаченко Олена,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.24
+"12/11/26, 14:20:41",Лисенко Владислав,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt submitted,The user submitted an attempt on quiz '301'.,web,192.168.1.29
+"12/11/26, 13:24:27",Лисенко Владислав,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.29
+"12/11/26, 13:07:16",Бондаренко Максим,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.21
+"12/11/26, 12:59:56",Бондаренко Максим,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.21
+"12/11/26, 12:39:10",Лисенко Владислав,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.29
+"12/11/26, 11:43:35",Лисенко Владислав,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.29
+"12/11/26, 11:40:11",Поліщук Назар,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.27
+"12/11/26, 11:14:55",Кравченко Софія,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.26
+"12/11/26, 11:10:48",Павленко Денис,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.33
+"12/11/26, 10:21:44",Лисенко Владислав,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.29
+"12/11/26, 09:26:39",Коваленко Анна,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.20
+"12/11/26, 09:05:33",Коваленко Анна,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.20
+"12/11/26, 08:36:02",Кравченко Софія,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.26
+"12/11/26, 08:32:22",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.21
+"12/11/26, 07:38:17",Бондаренко Максим,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.21
+"12/11/26, 07:24:22",Ткаченко Олена,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.24
+"12/11/26, 06:44:46",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.23
+"12/11/26, 06:09:22",Коваленко Анна,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.20
+"12/11/26, 05:55:17",Коваленко Анна,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.20
+"12/11/26, 04:55:38",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.24
+"11/11/26, 23:56:24",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.22
+"11/11/26, 23:48:00",Коваленко Анна,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.20
+"11/11/26, 22:27:32",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Quiz,Course module viewed,The user viewed the 'quiz' activity with course module id '301'.,web,192.168.1.22
+"11/11/26, 22:22:15",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.21
+"11/11/26, 21:26:23",Савченко Артем,-,Course: Інженерія якості ПЗ,Forum,Some content has been posted.,The user posted a reply in forum '401'.,web,192.168.1.25
+"11/11/26, 18:26:51",Петренко Богдан,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.31
+"11/11/26, 18:08:02",Кравченко Софія,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.26
+"11/11/26, 18:07:31",Мороз Юлія,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.32
+"11/11/26, 17:09:23",Мороз Юлія,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.32
+"11/11/26, 17:05:28",Мороз Юлія,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.32
+"11/11/26, 15:30:21",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.22
+"11/11/26, 15:19:08",Кравченко Софія,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.26
+"11/11/26, 15:09:18",Мороз Юлія,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.32
+"11/11/26, 14:53:16",Петренко Богдан,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.31
+"11/11/26, 14:05:42",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Forum,Discussion viewed,The user viewed discussion 'Лабораторна робота №2'.,web,192.168.1.23
+"11/11/26, 14:04:59",Ткаченко Олена,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.24
+"11/11/26, 13:48:23",Шевченко Ірина,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.22
+"11/11/26, 13:16:18",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.21
+"11/11/26, 12:00:12",Поліщук Назар,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.27
+"11/11/26, 10:39:44",Петренко Богдан,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.31
+"11/11/26, 10:16:47",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.24
+"11/11/26, 10:00:05",Петренко Богдан,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.31
+"11/11/26, 08:15:30",Кравченко Софія,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.26
+"11/11/26, 07:45:42",Савченко Артем,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.25
+"11/11/26, 07:00:18",Мельник Дмитро,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.23
+"11/11/26, 06:55:59",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.24
+"11/11/26, 05:02:14",Коваленко Анна,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.20
+"11/11/26, 02:05:50",Шевченко Ірина,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.22
+"11/11/26, 02:00:00",Коваленко Анна,-,Course: Інженерія якості ПЗ,Logs,Log report viewed,The user viewed the log report for the course.,web,192.168.1.20
+"10/11/26, 23:17:06",Кравченко Софія,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.26
+"10/11/26, 19:29:00",Кравченко Софія,-,Course: Інженерія якості ПЗ,Forum,Some content has been posted.,The user posted a reply in forum '401'.,web,192.168.1.26
+"10/11/26, 18:20:36",Поліщук Назар,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.27
+"10/11/26, 18:15:27",Романенко Катерина,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.30
+"10/11/26, 17:04:53",Олійник Вікторія,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.28
+"10/11/26, 16:17:18",Романенко Катерина,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.30
+"10/11/26, 15:27:41",Романенко Катерина,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.30
+"10/11/26, 14:35:21",Романенко Катерина,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.30
+"10/11/26, 13:52:50",Ткаченко Олена,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.24
+"10/11/26, 13:09:55",Олійник Вікторія,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.28
+"10/11/26, 11:31:31",Олійник Вікторія,-,Course: Інженерія якості ПЗ,Forum,Some content has been posted.,The user posted a reply in forum '401'.,web,192.168.1.28
+"10/11/26, 11:22:33",Олійник Вікторія,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.28
+"10/11/26, 10:54:17",Савченко Артем,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt submitted,The user submitted an attempt on quiz '301'.,web,192.168.1.25
+"10/11/26, 10:36:01",Коваленко Анна,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.20
+"10/11/26, 10:31:50",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.24
+"10/11/26, 08:06:37",Савченко Артем,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.25
+"10/11/26, 07:28:50",Кравченко Софія,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.26
+"10/11/26, 06:20:57",Коваленко Анна,-,Course: Інженерія якості ПЗ,Forum,Course module viewed,The user viewed the 'forum' activity with course module id '401'.,web,192.168.1.20
+"10/11/26, 05:38:52",Поліщук Назар,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.27
+"10/11/26, 01:56:09",Коваленко Анна,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.20
+"09/11/26, 22:35:14",Кравченко Софія,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.26
+"09/11/26, 22:00:00",Guest user,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,10.0.0.5
+"09/11/26, 20:37:19",Поліщук Назар,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.27
+"09/11/26, 20:13:35",Кравченко Софія,-,Course: Інженерія якості ПЗ,Forum,Course module viewed,The user viewed the 'forum' activity with course module id '401'.,web,192.168.1.26
+"09/11/26, 18:11:09",Кравченко Софія,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.26
+"09/11/26, 18:01:19",Кравченко Софія,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.26
+"09/11/26, 17:00:00",Guest user,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,10.0.0.5
+"09/11/26, 15:15:40",Савченко Артем,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.25
+"09/11/26, 13:37:43",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Forum,Some content has been posted.,The user posted a reply in forum '401'.,web,192.168.1.22
+"09/11/26, 11:41:53",Савченко Артем,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.25
+"09/11/26, 10:10:13",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Forum,Discussion viewed,The user viewed discussion 'Лабораторна робота №2'.,web,192.168.1.21
+"09/11/26, 07:27:09",Кравченко Софія,-,Course: Інженерія якості ПЗ,Forum,Discussion viewed,The user viewed discussion 'Лабораторна робота №2'.,web,192.168.1.26
+"09/11/26, 03:39:43",Поліщук Назар,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.27
+"09/11/26, 03:27:01",Поліщук Назар,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.27
+"09/11/26, 03:18:41",Поліщук Назар,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.27
+"09/11/26, 01:19:48",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.22
+"08/11/26, 22:00:56",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.21
+"08/11/26, 20:58:59",Бондаренко Максим,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.21
+"08/11/26, 20:57:39",Савченко Артем,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.25
+"08/11/26, 20:32:53",Савченко Артем,-,Course: Інженерія якості ПЗ,Forum,Some content has been posted.,The user posted a reply in forum '401'.,web,192.168.1.25
+"08/11/26, 18:50:56",Романенко Катерина,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.30
+"08/11/26, 18:44:19",Кравченко Софія,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.26
+"08/11/26, 17:30:57",Ткаченко Олена,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.24
+"08/11/26, 17:24:55",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.22
+"08/11/26, 17:21:23",Поліщук Назар,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.27
+"08/11/26, 16:55:48",Павленко Денис,-,Course: Інженерія якості ПЗ,Forum,Some content has been posted.,The user posted a reply in forum '401'.,web,192.168.1.33
+"08/11/26, 16:45:13",Романенко Катерина,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.30
+"08/11/26, 16:35:28",Павленко Денис,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.33
+"08/11/26, 15:41:51",Поліщук Назар,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.27
+"08/11/26, 14:34:03",Кравченко Софія,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.26
+"08/11/26, 13:35:34",Павленко Денис,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.33
+"08/11/26, 12:45:06",Романенко Катерина,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.30
+"08/11/26, 12:38:38",Романенко Катерина,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.30
+"08/11/26, 12:30:46",Савченко Артем,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.25
+"08/11/26, 11:39:23",Поліщук Назар,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.27
+"08/11/26, 11:24:26",Павленко Денис,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt submitted,The user submitted an attempt on quiz '301'.,web,192.168.1.33
+"08/11/26, 11:21:40",Павленко Денис,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.33
+"08/11/26, 10:19:13",Павленко Денис,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.33
+"08/11/26, 10:10:21",Романенко Катерина,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.30
+"08/11/26, 10:07:39",Павленко Денис,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.33
+"08/11/26, 10:02:12",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Quiz,Course module viewed,The user viewed the 'quiz' activity with course module id '301'.,web,192.168.1.22
+"08/11/26, 09:36:46",Шевченко Ірина,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.22
+"08/11/26, 08:05:34",Кравченко Софія,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt submitted,The user submitted an attempt on quiz '301'.,web,192.168.1.26
+"08/11/26, 03:06:05",Коваленко Анна,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.20
+"08/11/26, 00:27:48",Бондаренко Максим,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.21
+"07/11/26, 22:32:48",Савченко Артем,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.25
+"07/11/26, 21:14:39",Бондаренко Максим,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.21
+"07/11/26, 20:40:29",Поліщук Назар,-,Course: Інженерія якості ПЗ,Forum,Discussion viewed,The user viewed discussion 'Лабораторна робота №2'.,web,192.168.1.27
+"07/11/26, 19:19:06",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.21
+"07/11/26, 18:58:13",Бондаренко Максим,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.21
+"07/11/26, 16:08:42",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.24
+"07/11/26, 14:09:40",Поліщук Назар,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.27
+"07/11/26, 14:03:44",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.24
+"07/11/26, 13:39:59",Мельник Дмитро,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.23
+"07/11/26, 12:30:51",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Forum,Course module viewed,The user viewed the 'forum' activity with course module id '401'.,web,192.168.1.22
+"07/11/26, 10:28:08",Поліщук Назар,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.27
+"07/11/26, 10:14:36",Ткаченко Олена,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.24
+"07/11/26, 08:15:55",Савченко Артем,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.25
+"07/11/26, 08:06:59",Савченко Артем,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.25
+"07/11/26, 03:50:41",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Quiz,Course module viewed,The user viewed the 'quiz' activity with course module id '301'.,web,192.168.1.23
+"07/11/26, 03:28:45",Поліщук Назар,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt submitted,The user submitted an attempt on quiz '301'.,web,192.168.1.27
+"07/11/26, 03:16:51",Кравченко Софія,-,Course: Інженерія якості ПЗ,Forum,Discussion viewed,The user viewed discussion 'Лабораторна робота №2'.,web,192.168.1.26
+"07/11/26, 01:38:05",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Forum,Discussion viewed,The user viewed discussion 'Лабораторна робота №2'.,web,192.168.1.22
+"07/11/26, 01:00:07",Савченко Артем,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.25
+"07/11/26, 00:00:00",Коваленко Анна,-,Course: Інженерія якості ПЗ,Logs,Log report viewed,The user viewed the log report for the course.,web,192.168.1.20
+"06/11/26, 22:07:33",Коваленко Анна,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.20
+"06/11/26, 18:50:57",Олійник Вікторія,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.28
+"06/11/26, 18:50:03",Мороз Юлія,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.32
+"06/11/26, 18:09:15",Олійник Вікторія,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.28
+"06/11/26, 17:58:19",Павленко Денис,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.33
+"06/11/26, 17:33:53",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.24
+"06/11/26, 17:29:31",Павленко Денис,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.33
+"06/11/26, 17:06:30",Кравченко Софія,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.26
+"06/11/26, 17:00:00",Guest user,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,10.0.0.5
+"06/11/26, 16:52:01",Олійник Вікторія,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.28
+"06/11/26, 16:51:47",Поліщук Назар,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.27
+"06/11/26, 16:32:16",Петренко Богдан,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.31
+"06/11/26, 15:28:03",Мороз Юлія,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.32
+"06/11/26, 14:49:28",Мороз Юлія,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.32
+"06/11/26, 14:06:47",Павленко Денис,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.33
+"06/11/26, 14:05:19",Петренко Богдан,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.31
+"06/11/26, 13:16:29",Олійник Вікторія,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.28
+"06/11/26, 13:08:09",Олійник Вікторія,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.28
+"06/11/26, 11:45:16",Мороз Юлія,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.32
+"06/11/26, 11:27:33",Мороз Юлія,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.32
+"06/11/26, 11:11:58",Павленко Денис,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.33
+"06/11/26, 10:29:17",Павленко Денис,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.33
+"06/11/26, 10:23:47",Павленко Денис,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.33
+"06/11/26, 10:08:03",Петренко Богдан,-,Course: Інженерія якості ПЗ,Forum,Some content has been posted.,The user posted a reply in forum '401'.,web,192.168.1.31
+"06/11/26, 07:54:28",Кравченко Софія,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.26
+"06/11/26, 07:31:02",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.21
+"06/11/26, 07:16:46",Коваленко Анна,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.20
+"06/11/26, 06:49:19",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.22
+"06/11/26, 05:43:58",Іваненко Тарас,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.34
+"06/11/26, 03:57:29",Савченко Артем,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.25
+"06/11/26, 03:20:07",Коваленко Анна,-,Course: Інженерія якості ПЗ,Forum,Some content has been posted.,The user posted a reply in forum '401'.,web,192.168.1.20
+"06/11/26, 02:17:02",Савченко Артем,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.25
+"05/11/26, 23:56:00",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Forum,Course module viewed,The user viewed the 'forum' activity with course module id '401'.,web,192.168.1.21
+"05/11/26, 23:00:00",Guest user,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,10.0.0.5
+"05/11/26, 22:46:03",Кравченко Софія,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.26
+"05/11/26, 20:20:26",Коваленко Анна,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.20
+"05/11/26, 20:03:04",Ткаченко Олена,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.24
+"05/11/26, 19:47:56",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.22
+"05/11/26, 19:25:58",Савченко Артем,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.25
+"05/11/26, 18:50:53",Мороз Юлія,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.32
+"05/11/26, 18:46:38",Мороз Юлія,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.32
+"05/11/26, 18:29:30",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt submitted,The user submitted an attempt on quiz '301'.,web,192.168.1.21
+"05/11/26, 16:13:53",Бондаренко Максим,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.21
+"05/11/26, 15:52:52",Гриценко Олег,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.36
+"05/11/26, 14:27:15",Поліщук Назар,-,Course: Інженерія якості ПЗ,Quiz,Course module viewed,The user viewed the 'quiz' activity with course module id '301'.,web,192.168.1.27
+"05/11/26, 14:14:18",Ткаченко Олена,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.24
+"05/11/26, 13:51:46",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.23
+"05/11/26, 12:58:27",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.23
+"05/11/26, 11:50:56",Мороз Юлія,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.32
+"05/11/26, 11:27:08",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.23
+"05/11/26, 11:20:12",Мороз Юлія,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt submitted,The user submitted an attempt on quiz '301'.,web,192.168.1.32
+"05/11/26, 10:10:41",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.22
+"05/11/26, 10:00:36",Поліщук Назар,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.27
+"05/11/26, 09:41:27",Коваленко Анна,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.20
+"05/11/26, 05:40:12",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt submitted,The user submitted an attempt on quiz '301'.,web,192.168.1.24
+"05/11/26, 05:20:04",Іваненко Тарас,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.34
+"05/11/26, 01:38:33",Савченко Артем,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.25
+"05/11/26, 00:45:31",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt submitted,The user submitted an attempt on quiz '301'.,web,192.168.1.24
+"05/11/26, 00:05:44",Поліщук Назар,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.27
+"04/11/26, 23:43:14",Поліщук Назар,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.27
+"04/11/26, 23:41:38",Шевченко Ірина,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.22
+"04/11/26, 22:42:09",Ткаченко Олена,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.24
+"04/11/26, 22:00:00",Guest user,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,10.0.0.5
+"04/11/26, 21:28:12",Поліщук Назар,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.27
+"04/11/26, 21:01:40",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Forum,Course module viewed,The user viewed the 'forum' activity with course module id '401'.,web,192.168.1.21
+"04/11/26, 19:36:13",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.22
+"04/11/26, 19:01:07",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.21
+"04/11/26, 18:26:02",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.23
+"04/11/26, 17:05:27",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.23
+"04/11/26, 17:02:03",Кравченко Софія,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.26
+"04/11/26, 15:50:23",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Forum,Discussion viewed,The user viewed discussion 'Лабораторна робота №2'.,web,192.168.1.24
+"04/11/26, 15:24:25",Кравченко Софія,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.26
+"04/11/26, 14:41:05",Шевченко Ірина,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.22
+"04/11/26, 13:38:34",Шевченко Ірина,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.22
+"04/11/26, 12:48:59",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Forum,Discussion viewed,The user viewed discussion 'Лабораторна робота №2'.,web,192.168.1.24
+"04/11/26, 12:48:11",Мельник Дмитро,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.23
+"04/11/26, 12:34:38",Коваленко Анна,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.20
+"04/11/26, 11:54:15",Бондаренко Максим,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.21
+"04/11/26, 10:35:52",Поліщук Назар,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.27
+"04/11/26, 09:16:02",Шевченко Ірина,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.22
+"04/11/26, 09:02:20",Поліщук Назар,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.27
+"04/11/26, 08:05:57",Поліщук Назар,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.27
+"04/11/26, 07:51:06",Кравченко Софія,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.26
+"04/11/26, 07:41:30",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Quiz,Course module viewed,The user viewed the 'quiz' activity with course module id '301'.,web,192.168.1.23
+"04/11/26, 07:40:05",Савченко Артем,-,Course: Інженерія якості ПЗ,Forum,Some content has been posted.,The user posted a reply in forum '401'.,web,192.168.1.25
+"04/11/26, 06:39:08",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Forum,Discussion viewed,The user viewed discussion 'Лабораторна робота №2'.,web,192.168.1.24
+"04/11/26, 05:32:37",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.23
+"04/11/26, 05:23:51",Іваненко Тарас,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.34
+"04/11/26, 03:26:06",Поліщук Назар,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.27
+"04/11/26, 01:10:44",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Quiz,Course module viewed,The user viewed the 'quiz' activity with course module id '301'.,web,192.168.1.22
+"03/11/26, 23:26:28",Шевченко Ірина,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.22
+"03/11/26, 21:33:46",Кравченко Софія,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.26
+"03/11/26, 21:17:30",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Forum,Some content has been posted.,The user posted a reply in forum '401'.,web,192.168.1.21
+"03/11/26, 20:51:33",Гриценко Олег,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.36
+"03/11/26, 17:12:57",Бондаренко Максим,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.21
+"03/11/26, 16:53:09",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.21
+"03/11/26, 16:40:53",Мельник Дмитро,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.23
+"03/11/26, 16:33:27",Коваленко Анна,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.20
+"03/11/26, 15:30:47",Коваленко Анна,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.20
+"03/11/26, 15:09:30",Іваненко Тарас,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.34
+"03/11/26, 14:23:29",Ткаченко Олена,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.24
+"03/11/26, 13:02:06",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.23
+"03/11/26, 12:26:09",Мельник Дмитро,-,Course: Інженерія якості ПЗ,Forum,Discussion viewed,The user viewed discussion 'Лабораторна робота №2'.,web,192.168.1.23
+"03/11/26, 11:52:03",Козак Микита,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.38
+"03/11/26, 11:46:39",Коваленко Анна,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.20
+"03/11/26, 10:43:52",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Quiz,Course module viewed,The user viewed the 'quiz' activity with course module id '301'.,web,192.168.1.21
+"03/11/26, 10:29:10",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.22
+"03/11/26, 10:13:33",Савченко Артем,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.25
+"03/11/26, 09:31:15",Кравченко Софія,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.26
+"03/11/26, 08:53:06",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.22
+"03/11/26, 07:57:19",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.21
+"03/11/26, 07:52:44",Поліщук Назар,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.27
+"03/11/26, 07:19:58",Іваненко Тарас,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.34
+"03/11/26, 06:59:22",Поліщук Назар,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.27
+"03/11/26, 05:17:42",Козак Микита,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.38
+"03/11/26, 00:29:41",Коваленко Анна,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt started,The user started an attempt on quiz '301'.,web,192.168.1.20
+"03/11/26, 00:22:31",Іваненко Тарас,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.34
+"03/11/26, 00:13:19",Кравченко Софія,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.26
+"02/11/26, 22:25:48",Коваленко Анна,-,Course: Інженерія якості ПЗ,Assignment,Submission status viewed,The user viewed the submission status page for assignment '201'.,web,192.168.1.20
+"02/11/26, 20:09:00",Кравченко Софія,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.26
+"02/11/26, 20:03:28",Поліщук Назар,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.27
+"02/11/26, 19:22:02",Савченко Артем,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.25
+"02/11/26, 17:05:18",Іваненко Тарас,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.34
+"02/11/26, 14:37:05",Мельник Дмитро,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.23
+"02/11/26, 13:59:22",Гриценко Олег,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.36
+"02/11/26, 11:58:44",Савченко Артем,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.25
+"02/11/26, 09:48:44",Ткаченко Олена,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.24
+"02/11/26, 09:19:58",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt reviewed,The user reviewed attempt on quiz '301'.,web,192.168.1.21
+"02/11/26, 09:03:16",Гриценко Олег,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.36
+"02/11/26, 03:56:19",Гриценко Олег,-,Course: Інженерія якості ПЗ,URL,Course module viewed,The user viewed the 'url' activity with course module id '112'.,web,192.168.1.36
+"02/11/26, 02:55:53",Поліщук Назар,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.27
+"02/11/26, 00:18:43",Козак Микита,-,Course: Інженерія якості ПЗ,Book,Chapter viewed,The user viewed chapter '3' of the book with course module id '115'.,web,192.168.1.38
+"02/11/26, 00:01:56",Козак Микита,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.38
+"01/11/26, 23:58:51",Шевченко Ірина,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.22
+"01/11/26, 23:47:51",Шевченко Ірина,-,Course: Інженерія якості ПЗ,System,Course viewed,The user viewed the course with id '42'.,web,192.168.1.22
+"01/11/26, 23:31:30",Козак Микита,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.38
+"01/11/26, 20:34:34",Поліщук Назар,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.27
+"01/11/26, 20:01:46",Бондаренко Максим,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.21
+"01/11/26, 19:45:37",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Quiz,Quiz attempt submitted,The user submitted an attempt on quiz '301'.,web,192.168.1.22
+"01/11/26, 19:20:13",Кравченко Софія,-,Course: Інженерія якості ПЗ,Assignment,A submission has been submitted.,The user submitted work for assignment with course module id '201'.,web,192.168.1.26
+"01/11/26, 18:08:17",Поліщук Назар,-,Course: Інженерія якості ПЗ,Forum,Course module viewed,The user viewed the 'forum' activity with course module id '401'.,web,192.168.1.27
+"01/11/26, 17:38:05",Савченко Артем,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.25
+"01/11/26, 13:17:39",Мельник Дмитро,-,Course: Інженерія якості ПЗ,File,Course module viewed,The user viewed the 'file' activity with course module id '104'.,web,192.168.1.23
+"01/11/26, 12:44:19",Шевченко Ірина,-,Course: Інженерія якості ПЗ,Assignment,Course module viewed,The user viewed the 'assign' activity with course module id '201'.,web,192.168.1.22
+"01/11/26, 11:57:30",Ткаченко Олена,-,Course: Інженерія якості ПЗ,Page,Course module viewed,The user viewed the 'page' activity with course module id '108'.,web,192.168.1.24
+"01/11/26, 11:53:06",Поліщук Назар,-,Course: Інженерія якості ПЗ,Forum,Discussion viewed,The user viewed discussion 'Лабораторна робота №2'.,web,192.168.1.27
