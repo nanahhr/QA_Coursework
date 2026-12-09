@@ -53,12 +53,6 @@ def _explain_student_risk(row: pd.Series) -> str:
     elif total_events < 35:
         reasons.append("помірна/знижена активність")
 
-    if active_days <= 2:
-        reasons.append("мало активних днів")
-
-    if material_views < 5:
-        reasons.append("мало переглядів навчальних матеріалів")
-
     if assignment_events == 0 and quiz_events == 0:
         reasons.append("відсутня активність у Assignment та Quiz")
     elif interactive_events < 6:
@@ -70,7 +64,13 @@ def _explain_student_risk(row: pd.Series) -> str:
         reasons.append("ознаки відкладання роботи")
 
     if days_since_last >= 7:
-        reasons.append(f"неактивний {days_since_last:.1f} дн.")
+        reasons.append(f"без активності {days_since_last:.1f} дн.")
+
+    if active_days <= 2:
+        reasons.append("мало активних днів")
+
+    if material_views < 5:
+        reasons.append("мало переглядів навчальних матеріалів")
 
     if not reasons:
         return "Стабільна регулярна навчальна активність"

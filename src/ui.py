@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import html
-from datetime import datetime
+from datetime import datetime, timedelta
 from typing import Any
 
 import pandas as pd
@@ -86,15 +86,19 @@ def _handle_data_input() -> None:
             source_key = f"upload:{uploaded_file.name}:{uploaded_file.size}"
             if st.session_state["loaded_source_key"] != source_key:
                 try:
-                    raw_df, stats = parse_moodle_logs(uploaded_file, filename=uploaded_file.name)
+                    raw_df, stats = parse_moodle_logs(
+                        uploaded_file, filename=uploaded_file.name)
                     st.session_state["raw_logs_df"] = raw_df
                     st.session_state["parse_stats"] = stats
                     st.session_state["loaded_source_key"] = source_key
                     st.session_state["loaded_file_name"] = uploaded_file.name
                     st.session_state["use_sample_data"] = False
                     st.session_state["upload_error"] = None
+                    if not st.session_state.get("deadline_enabled") and not raw_df.empty:
+                        st.session_state["deadline_date"] = raw_df["Time"].max().date()
                 except MoodleLogValidationError as exc:
-                    st.session_state["upload_error"] = (exc.message, exc.details)
+                    st.session_state["upload_error"] = (
+                        exc.message, exc.details)
                     st.session_state["raw_logs_df"] = None
                     st.session_state["parse_stats"] = None
                     st.session_state["loaded_source_key"] = source_key
@@ -102,7 +106,7 @@ def _handle_data_input() -> None:
                 except Exception as exc:
                     st.session_state["upload_error"] = (
                         "Не вдалося обробити завантажений файл. Перевірте його формат і структуру колонок Moodle.",
-                        [str(exc)],
+                        [str(exc)[:250]],
                     )
                     st.session_state["raw_logs_df"] = None
                     st.session_state["parse_stats"] = None
@@ -119,18 +123,33 @@ def _handle_data_input() -> None:
                         st.session_state["loaded_source_key"] = source_key
                         st.session_state["loaded_file_name"] = SAMPLE_DATA_PATH.name
                         st.session_state["upload_error"] = None
+                        if not st.session_state.get("deadline_enabled") and not raw_df.empty:
+                            st.session_state["deadline_date"] = raw_df["Time"].max().date()
                     except MoodleLogValidationError as exc:
-                        st.session_state["upload_error"] = (exc.message, exc.details)
+                        st.session_state["upload_error"] = (
+                            exc.message, exc.details)
+                        st.session_state["raw_logs_df"] = None
+                        st.session_state["parse_stats"] = None
+                        st.session_state["loaded_file_name"] = None
+                        st.session_state["use_sample_data"] = False
                     except Exception as exc:
                         st.session_state["upload_error"] = (
                             "Не вдалося прочитати демонстраційний файл логів.",
-                            [str(exc)],
+                            [str(exc)[:250]],
                         )
+                        st.session_state["raw_logs_df"] = None
+                        st.session_state["parse_stats"] = None
+                        st.session_state["loaded_file_name"] = None
+                        st.session_state["use_sample_data"] = False
                 else:
                     st.session_state["upload_error"] = (
                         "Демонстраційний файл data/sample_moodle_logs.csv не знайдено.",
                         ["Запустіть python scripts/train_model.py для генерації демо-даних."],
                     )
+                    st.session_state["raw_logs_df"] = None
+                    st.session_state["parse_stats"] = None
+                    st.session_state["loaded_file_name"] = None
+                    st.session_state["use_sample_data"] = False
 
         st.divider()
         st.header("2. Фільтрація логів")
@@ -138,15 +157,16 @@ def _handle_data_input() -> None:
             "Виключати службові/гостьові акаунти",
             key="exclude_service_accounts",
         )
-        st.text_input(
-            "Додаткові акаунти для виключення",
-            key="custom_excluded_text",
-            placeholder="Напр.: Викладач Іванов, Тест",
-        )
-        st.checkbox(
-            "Виключати події перегляду логів (Component == 'Logs')",
-            key="exclude_log_events",
-        )
+        with st.expander("Додаткові налаштування", expanded=False):
+            st.text_input(
+                "Додаткові акаунти для виключення",
+                key="custom_excluded_text",
+                placeholder="Напр.: Викладач Іванов, Тест",
+            )
+            st.checkbox(
+                "Виключати події перегляду логів (Component == 'Logs')",
+                key="exclude_log_events",
+            )
 
         st.divider()
         st.header("3. Оцінка прокрастинації")
@@ -175,7 +195,7 @@ def _render_empty_state() -> None:
 
     with st.expander("Вимоги до структури логів Moodle"):
         st.markdown(
-            "Підтримуються формати **CSV** (кодування UTF-8 / Windows-1251, роздільники `,`, `;`, `Tab`) "
+            "Підтримуються формати **CSV** (кодування UTF-8, роздільники `,`, `;`, `Tab`) "
             "та **XLSX**. Обов'язкові колонки:"
         )
         st.code(", ".join(REQUIRED_COLUMNS), language="text")
@@ -198,13 +218,32 @@ def _render_overview_section(
     n_green = int(counts.get("Green", 0))
     n_yellow = int(counts.get("Yellow", 0))
     n_red = int(counts.get("Red", 0))
-    avg_proc = float(predictions_df["procrastination_index"].mean()) if total_students else 0.0
+    avg_proc = float(
+        predictions_df["procrastination_index"].mean()) if total_students else 0.0
 
     k1, k2, k3, k4, k5 = st.columns(5)
     k1.metric("Всього студентів", total_students)
-    k2.metric("Green (Низький)", f"{n_green}", f"{(n_green / max(total_students, 1) * 100):.1f}%")
-    k3.metric("Yellow (Середній)", f"{n_yellow}", f"{(n_yellow / max(total_students, 1) * 100):.1f}%")
-    k4.metric("Red (Високий)", f"{n_red}", f"{(n_red / max(total_students, 1) * 100):.1f}%")
+    k2.metric(
+        "Green (Низький)",
+        f"{n_green}",
+        delta=f"{(n_green / max(total_students, 1) * 100):.1f}% від групи",
+        delta_color="off",
+        delta_arrow="off",
+    )
+    k3.metric(
+        "Yellow (Середній)",
+        f"{n_yellow}",
+        delta=f"{(n_yellow / max(total_students, 1) * 100):.1f}% від групи",
+        delta_color="off",
+        delta_arrow="off",
+    )
+    k4.metric(
+        "Red (Високий)",
+        f"{n_red}",
+        delta=f"{(n_red / max(total_students, 1) * 100):.1f}% від групи",
+        delta_color="off",
+        delta_arrow="off",
+    )
     k5.metric("Сер. прокрастинація", f"{avg_proc:.2f}")
 
     st.subheader("Загальний дашборд ризиків")
@@ -227,7 +266,8 @@ def _render_overview_section(
             title="Розподіл студентів за зонами ризику",
         )
         fig_pie.update_traces(textposition="inside", textinfo="value+percent")
-        fig_pie.update_layout(margin=dict(t=45, b=15, l=15, r=15), legend_title_text="Зона")
+        fig_pie.update_layout(margin=dict(
+            t=45, b=15, l=15, r=15), legend_title_text="Зона")
         st.plotly_chart(fig_pie, use_container_width=True)
 
     with chart_right:
@@ -236,7 +276,6 @@ def _render_overview_section(
             x="total_events",
             y="procrastination_index",
             color="risk_level",
-            size="risk_score",
             color_discrete_map=RISK_COLORS,
             category_orders={"risk_level": ["Red", "Yellow", "Green"]},
             hover_name="student_name",
@@ -253,7 +292,17 @@ def _render_overview_section(
             },
             title="Активність та прокрастинація студентів",
         )
-        fig_scatter.update_layout(margin=dict(t=45, b=15, l=15, r=15))
+        fig_scatter.update_traces(
+            marker=dict(
+                size=12,
+                opacity=0.9,
+                line=dict(width=1, color="rgba(255, 255, 255, 0.7)"),
+            )
+        )
+        fig_scatter.update_layout(
+            margin=dict(t=45, b=15, l=15, r=15),
+            legend=dict(itemsizing="constant"),
+        )
         st.plotly_chart(fig_scatter, use_container_width=True)
 
 
@@ -279,7 +328,8 @@ def _render_students_table_and_export(predictions_df: pd.DataFrame) -> pd.DataFr
     query = st.session_state["search_query"].strip().lower()
     if query:
         filtered = filtered[
-            filtered["student_name"].astype(str).str.lower().str.contains(query, regex=False)
+            filtered["student_name"].astype(
+                str).str.lower().str.contains(query, regex=False)
         ]
 
     selected_levels = st.session_state["selected_risk_levels"]
@@ -353,6 +403,46 @@ def _render_students_table_and_export(predictions_df: pd.DataFrame) -> pd.DataFr
     return filtered
 
 
+def _build_student_timeline_figure(
+    student_logs: pd.DataFrame,
+    student_name: str,
+):
+    """Build daily stacked bar timeline figure, keeping bars visible even for 1 active day."""
+    timeline_df = student_logs.copy()
+    timeline_df["Time"] = pd.to_datetime(timeline_df["Time"], errors="coerce")
+    timeline_df = timeline_df.dropna(subset=["Time"])
+    timeline_df["Дата"] = timeline_df["Time"].dt.date
+    daily_counts = (
+        timeline_df.groupby(["Дата", "Component"], as_index=False)
+        .size()
+        .rename(columns={"size": "Кількість подій"})
+    )
+    if daily_counts.empty:
+        return None
+
+    fig_timeline = px.bar(
+        daily_counts,
+        x="Дата",
+        y="Кількість подій",
+        color="Component",
+        barmode="stack",
+        title=f"Хронологія навчальної активності: {student_name}",
+    )
+    # Use explicit 0.5-day width (in ms) on date axis so 1-day bars never collapse to 0 px.
+    fig_timeline.update_traces(width=43_200_000)
+    if daily_counts["Дата"].nunique() == 1:
+        only_day = daily_counts["Дата"].iloc[0]
+        fig_timeline.update_xaxes(
+            dtick="D1",
+            range=[only_day - timedelta(days=1), only_day + timedelta(days=1)],
+        )
+    fig_timeline.update_layout(
+        margin=dict(t=40, b=15, l=15, r=15),
+        height=300,
+    )
+    return fig_timeline
+
+
 def _render_student_detail_card(
     predictions_df: pd.DataFrame,
     filtered_logs_df: pd.DataFrame,
@@ -371,7 +461,8 @@ def _render_student_detail_card(
         key="selected_student",
     )
 
-    row = predictions_df.loc[predictions_df["student_name"] == chosen_student].iloc[0]
+    row = predictions_df.loc[predictions_df["student_name"]
+                             == chosen_student].iloc[0]
     risk_lvl = str(row["risk_level"])
     badge_html = f'<span class="risk-badge risk-{risk_lvl}">{risk_lvl} ({RISK_SHORT_UA.get(risk_lvl, risk_lvl)})</span>'
 
@@ -379,7 +470,8 @@ def _render_student_detail_card(
         head_left, head_right = st.columns([2.2, 1.3])
         with head_left:
             safe_student_name = html.escape(str(chosen_student))
-            st.markdown(f"### {safe_student_name} &nbsp; {badge_html}", unsafe_allow_html=True)
+            st.markdown(
+                f"### {safe_student_name} &nbsp; {badge_html}", unsafe_allow_html=True)
             st.write(f"**Фактори ризику:** {row['risk_reasons']}")
         with head_right:
             st.metric("Індекс ризику (0–100)", f"{row['risk_score']:.1f}")
@@ -402,28 +494,12 @@ def _render_student_detail_card(
         return
 
     # Activity timeline chart by day and component
-    timeline_df = student_logs.copy()
-    timeline_df["Time"] = pd.to_datetime(timeline_df["Time"], errors="coerce")
-    timeline_df = timeline_df.dropna(subset=["Time"])
-    timeline_df["Дата"] = timeline_df["Time"].dt.date
-    daily_counts = (
-        timeline_df.groupby(["Дата", "Component"], as_index=False)
-        .size()
-        .rename(columns={"size": "Кількість подій"})
-    )
-    if not daily_counts.empty:
-        fig_timeline = px.bar(
-            daily_counts,
-            x="Дата",
-            y="Кількість подій",
-            color="Component",
-            title=f"Хронологія навчальної активності: {chosen_student}",
-        )
-        fig_timeline.update_layout(margin=dict(t=40, b=15, l=15, r=15), height=300)
+    fig_timeline = _build_student_timeline_figure(student_logs, chosen_student)
+    if fig_timeline is not None:
         st.plotly_chart(fig_timeline, use_container_width=True)
 
     components_list = ["Усі компоненти"] + sorted(
-        student_logs["Component"].dropna().astype(str).unique().tolist()
+        student_logs["Component"].replace("", pd.NA).dropna().astype(str).unique().tolist()
     )
     if st.session_state.get("student_event_component_filter") not in components_list:
         st.session_state["student_event_component_filter"] = "Усі компоненти"
@@ -474,7 +550,7 @@ def render_dashboard() -> None:
     init_session_state()
     _inject_styles()
 
-    st.title("Learning Analytics Dashboard — Прогнозування ризику неуспішності")
+    st.title("Learning Analytics Dashboard")
     st.caption(
         "Аналіз активності студентів за логами LMS Moodle та класифікація зон ризику (Green / Yellow / Red)."
     )
@@ -522,7 +598,8 @@ def render_dashboard() -> None:
             st.session_state["deadline_time"],
         )
 
-    features_df = compute_student_features(filtered_logs_df, deadline=deadline_dt)
+    features_df = compute_student_features(
+        filtered_logs_df, deadline=deadline_dt)
     predictor = _load_predictor()
     predictions_df = predictor.predict(features_df)
 

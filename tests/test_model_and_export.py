@@ -183,3 +183,11 @@ def test_export_preserves_full_long_risk_reasons() -> None:
     headers = [cell.value for cell in ws[1]]
     reason_col_idx = headers.index("Фактори ризику") + 1
     assert ws.cell(row=2, column=reason_col_idx).value == long_reason
+
+
+def test_risk_explanation_prioritizes_actionable_factors() -> None:
+    df = _sample_feature_rows()
+    preds = RiskPredictor().predict(df).set_index("student_name")
+    high_risk_reason = preds.loc["High Risk Student", "risk_reasons"].lower()
+    assert "assignment та quiz" in high_risk_reason
+    assert "прокрастинації" in high_risk_reason

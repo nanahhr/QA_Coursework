@@ -9,8 +9,7 @@ from src.ui import render_dashboard
 
 def main() -> None:
     st.set_page_config(
-        page_title="Learning Analytics Dashboard | Moodle Risk",
-        page_icon="📊",
+        page_title="Learning Analytics Dashboard",
         layout="wide",
         initial_sidebar_state="expanded",
     )

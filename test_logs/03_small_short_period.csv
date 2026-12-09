@@ -1,0 +1,10 @@
+﻿Time,User full name,Affected user,Event context,Component,Event name,Description,Origin,IP address
+"25/11/26, 17:52:38",Тест-Студент Альфа,-,Course: Міні-модуль,File,Course module viewed,Viewed file 1,web,203.0.113.10
+"25/11/26, 17:55:10",Тест-Студент Альфа,-,Course: Міні-модуль,Assignment,A submission has been submitted.,Submitted task 1,web,203.0.113.10
+"25/11/26, 18:10:00",Тест-Студент Альфа,-,Course: Міні-модуль,Quiz,Quiz attempt submitted,Finished quiz 1,web,203.0.113.10
+"24/11/26, 10:00:00",Тест-Студент Альфа,-,Course: Міні-модуль,Page,Course module viewed,Viewed syllabus,web,203.0.113.10
+"23/11/26, 14:20:00",Тест-Студент Альфа,-,Course: Міні-модуль,Forum,Some content has been posted.,Posted question,web,203.0.113.10
+"25/11/26, 16:00:00",Тест-Студент Бета,-,Course: Міні-модуль,File,Course module viewed,Viewed file 1,web,203.0.113.10
+"25/11/26, 16:00:00",Тест-Студент Бета,-,Course: Міні-модуль,Assignment,Course module viewed,Viewed assignment,web,203.0.113.10
+"23/11/26, 09:15:00",Тест-Студент Гамма,-,Course: Міні-модуль,Page,Course module viewed,Single early view,web,203.0.113.10
+"25/11/26, 19:00:00",Guest user,-,Course: Міні-модуль,File,Course module viewed,Guest preview,web,203.0.113.10

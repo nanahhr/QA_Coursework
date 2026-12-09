@@ -224,7 +224,9 @@ def _parse_moodle_timestamps(series: pd.Series) -> pd.Series:
 
     remaining = parsed.isna() & text_series.ne("")
     if remaining.any():
-        fallback = pd.to_datetime(text_series[remaining], dayfirst=True, errors="coerce")
+        fallback = pd.to_datetime(
+            text_series[remaining], format="mixed", dayfirst=True, errors="coerce"
+        )
         parsed.loc[remaining] = fallback
 
     return parsed
@@ -265,7 +267,16 @@ def parse_moodle_logs(
         stats.file_type = "csv"
         text, encoding = _decode_text(raw_bytes)
         stats.detected_encoding = encoding
-        delimiter = _detect_delimiter(text)
+
+        # Strip optional Excel 'sep=;' / 'sep=,' directive on the first line
+        lines = text.splitlines()
+        if lines and re.match(r"^\s*sep\s*=\s*[,;\t]\s*$", lines[0], flags=re.IGNORECASE):
+            explicit_sep = lines[0].split("=", 1)[1].strip()
+            text = "\n".join(lines[1:])
+            delimiter = explicit_sep if explicit_sep in CANDIDATE_DELIMITERS else _detect_delimiter(text)
+        else:
+            delimiter = _detect_delimiter(text)
+
         stats.detected_delimiter = delimiter
         try:
             raw_df = pd.read_csv(

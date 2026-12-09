@@ -1,0 +1,7 @@
+ Time ; User full name ;Affected user;Event context; Component ;Event name;Description;Origin;IP address
+ 25/11/26, 17:52:38 ;  Студент   Демченко  ;-;Курс: Тестування;Assignment;A submission has been submitted.;Робота здана;web;198.51.100.25
+24/11/26, 12:30:00;Студент Демченко;-;Курс: Тестування;File;Course module viewed;Перегляд лекції;web;198.51.100.25
+23/11/26, 11:00:00;Студент Демченко;-;Курс: Тестування;Quiz;Quiz attempt submitted;Тест пройдено;web;198.51.100.25
+22/11/26, 15:10:00;Студент Ковальчук;-;Курс: Тестування;Page;Course module viewed;Перегляд сторінки;web;198.51.100.25
+25/11/26, 09:00:00;  admin   user (Методист) ;-;Курс: Тестування;Logs;Log report viewed;Перегляд журналу;web;198.51.100.25
+25/11/26, 10:00:00;Test Guest user 2;-;Курс: Тестування;File;Course module viewed;Гостьовий доступ;web;198.51.100.25

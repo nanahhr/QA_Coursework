@@ -177,3 +177,13 @@ def test_corrupted_xlsx_and_binary_csv_raise_validation_error() -> None:
     with pytest.raises(MoodleLogValidationError) as bin_exc:
         parse_moodle_logs(io.BytesIO(b"\x00\x01\x02bad-binary-data"), filename="binary.csv")
     assert "нульові байти" in bin_exc.value.message.lower()
+
+
+def test_parse_csv_with_excel_sep_directive() -> None:
+    df_in = pd.DataFrame(_sample_rows())
+    csv_text = "sep=;\n" + df_in.to_csv(index=False, sep=";")
+    parsed_df, stats = parse_moodle_logs(
+        io.BytesIO(csv_text.encode("utf-8-sig")), filename="excel_sep.csv"
+    )
+    assert stats.detected_delimiter == ";"
+    assert len(parsed_df) == 3

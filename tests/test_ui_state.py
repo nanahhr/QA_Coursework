@@ -13,6 +13,7 @@ from src.features import compute_student_features
 from src.model import RiskPredictor
 from src.parser import filter_moodle_logs, parse_moodle_logs
 from src.state import init_session_state, reset_loaded_data, sync_selected_student
+from src.ui import _build_student_timeline_figure
 
 
 def test_session_state_initialization_and_student_persistence() -> None:
@@ -101,3 +102,21 @@ def test_reset_loaded_data_clears_state_and_rotates_uploader_key() -> None:
         assert fake_state["upload_error"] is None
         assert fake_state["uploader_key_version"] == 1
         assert fake_state["search_query"] == "Анна"
+
+
+def test_single_day_timeline_figure_has_visible_stacked_bar_width() -> None:
+    """Verify 1-day student activity chart sets explicit bar width so bars don't disappear."""
+    import pandas as pd
+
+    logs = pd.DataFrame(
+        [
+            {"Time": pd.Timestamp("2026-11-25 10:00:00"), "Component": "File"},
+            {"Time": pd.Timestamp("2026-11-25 10:15:00"), "Component": "File"},
+            {"Time": pd.Timestamp("2026-11-25 11:00:00"), "Component": "Assignment"},
+        ]
+    )
+    fig = _build_student_timeline_figure(logs, "Сидоренко Аліна")
+    assert fig is not None
+    assert fig.layout.barmode == "stack"
+    assert len(fig.data) == 2
+    assert all(trace.width == 43_200_000 for trace in fig.data)

@@ -1,0 +1,4 @@
+﻿Time,User full name,Affected user,Event context,Component,Event name,Description,Origin,IP address
+некоректна_дата,Тест-Студент Альфа,-,Course: Міні-модуль,File,Course module viewed,Viewed file 1,web,203.0.113.10
+"99/99/99, 25:61:00",Тест-Студент Альфа,-,Course: Міні-модуль,Assignment,A submission has been submitted.,Submitted task 1,web,203.0.113.10
+N/A,Тест-Студент Альфа,-,Course: Міні-модуль,Quiz,Quiz attempt submitted,Finished quiz 1,web,203.0.113.10
